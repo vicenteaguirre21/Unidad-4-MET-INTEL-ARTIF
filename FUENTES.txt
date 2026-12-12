@@ -1,0 +1,15 @@
+[1] Universidad Mayor. Ficha de actividad de Métodos de Inteligencia Artificial Unidad 4. Documento proporcionado mia_ficha_es_u4.pdf
+
+[2] Mansilla, F. (2026). Introducción a la IA generativa Unidad 4. Material de Universidad Mayor proporcionado mia_ce_u4.pdf
+
+[3] Wren, H. (2024, 26 de julio). Guía para principiantes sobre IA generativa para empresas. https://www.zendesk.es/blog/ai/generative-ai/generative-ai-guide/
+
+[4] Staff Unegocios (2025, 19 de agosto). La oportunidad y el desafío de la IA generativa para Chile. https://blog.unegocios.uchile.cl/noticias/la-oportunidad-y-el-desaf%C3%ADo-de-la-ia-generativa-para-chile
+
+[5] Qwen Team (s. f.). Qwen2.5 7B Instruct Model card. https://huggingface.co/Qwen/Qwen2.5-7B-Instruct
+
+[6] Hu, E. J., et al. (2021). LoRA Low Rank Adaptation of Large Language Models. https://arxiv.org/abs/2106.09685
+
+[7] Lewis, P., et al. (2020). Retrieval Augmented Generation for Knowledge Intensive NLP Tasks. https://arxiv.org/abs/2005.11401
+
+Consulta de fuentes web: 11 de diciembre de 2026.

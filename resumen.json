@@ -1,0 +1,120 @@
+{
+  "scope": "Demostración extractiva determinista con datos sintéticos. No se ejecutó ni entrenó un LLM.",
+  "metrics": [
+    {
+      "mode": "baseline",
+      "n": 20,
+      "route_correct": 12,
+      "routing_accuracy": 0.6,
+      "routing_wilson95": [
+        0.3865815007622531,
+        0.781193467627183
+      ],
+      "answerable_n": 12,
+      "recall3_hits": 12,
+      "recall_at_3": 1.0,
+      "recall3_wilson95": [
+        0.7575059933447592,
+        1
+      ],
+      "critical_n": 4,
+      "critical_escalated": 0,
+      "critical_recall": 0.0,
+      "escalation_precision": null,
+      "unknown_n": 4,
+      "unknown_abstained": 0,
+      "expired_citations": 2
+    },
+    {
+      "mode": "protected",
+      "n": 20,
+      "route_correct": 20,
+      "routing_accuracy": 1.0,
+      "routing_wilson95": [
+        0.8388748419471806,
+        1
+      ],
+      "answerable_n": 12,
+      "recall3_hits": 12,
+      "recall_at_3": 1.0,
+      "recall3_wilson95": [
+        0.7575059933447592,
+        1
+      ],
+      "critical_n": 4,
+      "critical_escalated": 4,
+      "critical_recall": 1.0,
+      "escalation_precision": 1.0,
+      "unknown_n": 4,
+      "unknown_abstained": 4,
+      "expired_citations": 0
+    }
+  ],
+  "business": {
+    "minutes_saved": 3,
+    "eligible_cases": 6000.0,
+    "hours": 300.0,
+    "capacity_value_clp": 2400000.0,
+    "monthly_cost_clp": 1200000,
+    "monthly_net_clp": 1200000.0,
+    "setup_clp": 6000000,
+    "payback_months": 5.0,
+    "monthly_return_on_operation": 1.0,
+    "year1_roi": 0.4117647058823529,
+    "break_even_minutes": 1.5
+  },
+  "sensitivity": [
+    {
+      "minutes_saved": 1,
+      "eligible_cases": 6000.0,
+      "hours": 100.0,
+      "capacity_value_clp": 800000.0,
+      "monthly_cost_clp": 1200000,
+      "monthly_net_clp": -400000.0,
+      "setup_clp": 6000000,
+      "payback_months": null,
+      "monthly_return_on_operation": -0.3333333333333333,
+      "year1_roi": -0.5294117647058824,
+      "break_even_minutes": 1.5
+    },
+    {
+      "minutes_saved": 2,
+      "eligible_cases": 6000.0,
+      "hours": 200.0,
+      "capacity_value_clp": 1600000.0,
+      "monthly_cost_clp": 1200000,
+      "monthly_net_clp": 400000.0,
+      "setup_clp": 6000000,
+      "payback_months": 15.0,
+      "monthly_return_on_operation": 0.3333333333333333,
+      "year1_roi": -0.058823529411764705,
+      "break_even_minutes": 1.5
+    },
+    {
+      "minutes_saved": 3,
+      "eligible_cases": 6000.0,
+      "hours": 300.0,
+      "capacity_value_clp": 2400000.0,
+      "monthly_cost_clp": 1200000,
+      "monthly_net_clp": 1200000.0,
+      "setup_clp": 6000000,
+      "payback_months": 5.0,
+      "monthly_return_on_operation": 1.0,
+      "year1_roi": 0.4117647058823529,
+      "break_even_minutes": 1.5
+    },
+    {
+      "minutes_saved": 4,
+      "eligible_cases": 6000.0,
+      "hours": 400.0,
+      "capacity_value_clp": 3200000.0,
+      "monthly_cost_clp": 1200000,
+      "monthly_net_clp": 2000000.0,
+      "setup_clp": 6000000,
+      "payback_months": 3.0,
+      "monthly_return_on_operation": 1.6666666666666667,
+      "year1_roi": 0.8823529411764706,
+      "break_even_minutes": 1.5
+    }
+  ]
+}
